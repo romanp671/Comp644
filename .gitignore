@@ -1,0 +1,30 @@
+
+# Large datasets and generated Spark files
+/crashes*.csv
+/parties*.csv
+*.parquet
+*.parquet/
+**/checkpoint/
+**/checkpoints/
+final_pipeline_results/
+__pycache__/
+.venv/
+
+# Generated Spark output
+results/spark_pipeline/
+*.crc
+*.parquet
+
+# Kafka temporary output
+03_structured_streaming/kafka_results/**/consumer.log
+03_structured_streaming/kafka_results/**/consumed_events.jsonl
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*

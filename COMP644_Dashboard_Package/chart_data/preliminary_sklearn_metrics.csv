@@ -1,0 +1,5 @@
+metric,logistic_regression_pct,decision_tree_pct
+Accuracy,66.19,66.09
+Precision,66.36,67.45
+Recall,41.16,38.75
+F1,50.80,49.22

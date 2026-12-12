@@ -1,0 +1,2 @@
+framework,model,train_rows,test_rows,accuracy,precision,recall,f1,roc_auc,fit_seconds,tn,fp,fn,tp,features,scope
+Spark MLlib,Logistic Regression,172078,42923,0.6301516669384712,0.6351170568561872,0.6800662518465463,0.6568235370414405,0.6797209407760819,10.94510162000006,11856,8728,7147,15192,"['collision_type', 'weather', 'road_condition', 'lighting']",2026 known labels; hash 80/20 split

@@ -1,0 +1,244 @@
+Feature,Importance
+categorical__Collision Type Description_SIDE SWIPE,0.3696985756002214
+categorical__Collision Type Description_BROADSIDE,0.1898913823943529
+categorical__Collision Type Description_VEHICLE/PEDESTRAIN,0.18337764727602424
+categorical__Collision Type Description_HIT OBJECT,0.07014800601817898
+categorical__Collision Type Description_OVERTURNED,0.05159377427060216
+categorical__IsFreeway_Missing,0.04444303295038388
+categorical__Collision Type Description_HEAD-ON,0.031536546229939545
+categorical__Time Of Day_Late Night,0.02347568259647697
+categorical__Collision Type Description_OTHER,0.016397574496146854
+categorical__LightingDescription_DAYLIGHT,0.004070389541114732
+categorical__Road Condition 1_OBSTRUCTION ON ROADWAY*,0.0013878473967286807
+categorical__LightingDescription_DARK-NO STREET LIGHTS,0.0012669294851354847
+categorical__Day Of Week_Sunday,0.001067901360654544
+categorical__Weather 1_CLEAR,0.001032048686508297
+categorical__IsFreeway_True,0.0010256364721496578
+categorical__LightingDescription_DARK-STREET LIGHTS,0.001007937774454319
+categorical__Road Condition 1_NO UNUSUAL CONDITIONS,0.0009951862037342193
+categorical__Day Of Week_Thursday,0.0009537801471969296
+categorical__Weather 1_RAINING,0.0008513821663938824
+categorical__Day Of Week_Saturday,0.0007947824297020078
+categorical__Day Of Week_Wednesday,0.0007568026987446616
+categorical__Time Of Day_Evening,0.0007291678033013127
+categorical__Weather 1_CLOUDY,0.0006593374593174166
+categorical__Time Of Day_Morning,0.0005717899453556396
+categorical__Day Of Week_Tuesday,0.0004686113172259379
+categorical__LightingDescription_DUSK-DAWN,0.0004347736813060051
+categorical__Road Condition 1_CONSTRUCTION-REPAIR ZONE,0.0003424374553498556
+categorical__Day Of Week_Friday,0.0002798645123606338
+categorical__Road Condition 1_Missing,0.00022662475821929844
+categorical__Day Of Week_Monday,0.0002177640287146766
+categorical__Time Of Day_Afternoon,0.00016992915127929427
+categorical__IsFreeway_False,6.664610208431312e-05
+categorical__Weather 1_Missing,5.6074177026690845e-05
+categorical__Road Condition 1_NO UNUSUAL CONDITIONS - NO UNUSUAL CONDITIONS,4.133413614386501e-06
+categorical__Weather 1_DRIZZLING,0.0
+categorical__Weather 1_NIGHT TIME,0.0
+categorical__Weather 1_NIGHT/DARK,0.0
+categorical__Weather 1_DUST PLUME,0.0
+categorical__Weather 1_DARK,0.0
+categorical__Weather 1_HAIL,0.0
+categorical__Weather 1_HAIL STORM,0.0
+categorical__Weather 1_HAILING,0.0
+categorical__Weather 1_DUST LOW VISIBILITY,0.0
+categorical__Weather 1_HEAVY SMOKE,0.0
+categorical__Weather 1_HOT,0.0
+categorical__Weather 1_LIGHT MIST,0.0
+categorical__Weather 1_DUST,0.0
+categorical__Weather 1_LIGHT RAIN,0.0
+categorical__Weather 1_MISTY,0.0
+categorical__Weather 1_NIGHT,0.0
+categorical__Weather 1_FOG/VISIBILITY,0.0
+categorical__Weather 1_WET,0.0
+categorical__Weather 1_UNKNOWN- NO AT SCENE INV.,0.0
+categorical__Weather 1_UNKNOWN,0.0
+categorical__Weather 1_UNK,0.0
+categorical__Weather 1_SUNSET,0.0
+categorical__Weather 1_WIND,0.0
+categorical__Road Condition 1_CONSTRUCTION-REPAIR ZONE - CONSTRUCTION-REPAIR ZONE,0.0
+categorical__Road Condition 1_FLOODED*,0.0
+categorical__Road Condition 1_LOOSE MATERIAL ON ROADWAY* - LOOSE MATERIAL ON ROADWAY*,0.0
+categorical__Road Condition 1_LOOSE MATERIAL ON ROADWAY*,0.0
+categorical__Road Condition 1_HOLES- DEEPRUT* - HOLES- DEEPRUT*,0.0
+categorical__Road Condition 1_HOLES- DEEPRUT*,0.0
+categorical__Road Condition 1_OBSTRUCTION ON ROADWAY* - OBSTRUCTION ON ROADWAY*,0.0
+categorical__Road Condition 1_OTHER*,0.0
+categorical__Road Condition 1_OTHER* - 8 DEGREE INCLINE,0.0
+categorical__Road Condition 1_OTHER* - ALLEYWAY,0.0
+categorical__Road Condition 1_OTHER* - ANGLED,0.0
+categorical__Road Condition 1_OTHER* - ANIMAL IN ROAD WAY,0.0
+categorical__Road Condition 1_OTHER* - AUTOMATIC CAR WASH,0.0
+categorical__Road Condition 1_OTHER* - BASE ON CONE ON PAVEMENT,0.0
+categorical__Road Condition 1_OTHER* - BEACH SAND,0.0
+categorical__Road Condition 1_OTHER* - BLACK ICE,0.0
+categorical__Road Condition 1_OTHER* - BLACK ICE ON ROAD,0.0
+categorical__Road Condition 1_OTHER* - BLIND CURVE; DOWNHILL,0.0
+categorical__Road Condition 1_OTHER* - BLIND HILLTOP,0.0
+categorical__Road Condition 1_OTHER* - BO SIGNALS,0.0
+categorical__Road Condition 1_OTHER* - BUMP IN PATH,0.0
+categorical__Road Condition 1_OTHER* - BUMP ON SHOULDER,0.0
+categorical__Road Condition 1_OTHER* - BUMPY,0.0
+categorical__Road Condition 1_OTHER* - CAMPSITE ACCESS RD,0.0
+categorical__Road Condition 1_OTHER* - CAR WASH,0.0
+categorical__Road Condition 1_OTHER* - CAR WASH CONVEYER,0.0
+categorical__Road Condition 1_OTHER* - CAR WASH CONVEYER BELT,0.0
+categorical__Road Condition 1_OTHER* - CARWASH,0.0
+categorical__Road Condition 1_OTHER* - CHECKPOINT,0.0
+categorical__Road Condition 1_OTHER* - CLOSED LANES,0.0
+categorical__Road Condition 1_OTHER* - CLOSED ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - COMM. CHKPT SETUP,0.0
+categorical__Road Condition 1_OTHER* - CONE PATTERN,0.0
+categorical__Road Condition 1_OTHER* - CONSTRUCTION AREA,0.0
+categorical__Road Condition 1_OTHER* - CONSTRUCTION ON ROADSIDE,0.0
+categorical__Road Condition 1_OTHER* - CONSTRUCTION ZONE,0.0
+categorical__Road Condition 1_OTHER* - COUNTER REPORT,0.0
+categorical__Road Condition 1_OTHER* - CRACKS ON ROAD,0.0
+categorical__Road Condition 1_OTHER* - DEAD END,0.0
+categorical__Road Condition 1_OTHER* - DIP,0.0
+categorical__Road Condition 1_OTHER* - DIPS,0.0
+categorical__Road Condition 1_OTHER* - DIRT PARKING LOT,0.0
+categorical__Road Condition 1_OTHER* - DIRT ROAD,0.0
+categorical__Road Condition 1_OTHER* - DIRT ROADWAY,0.0
+categorical__Weather 1_OVERCAST,0.0
+categorical__Weather 1_OTHER,0.0
+categorical__Weather 1_PARKING STRUCTURE,0.0
+categorical__Weather 1_PARTIALLY FOGGY,0.0
+categorical__Weather 1_SMOKE,0.0
+categorical__Weather 1_SMOKE FOG,0.0
+categorical__Weather 1_SNOWING,0.0
+categorical__Weather 1_SUN SHINING ON FACE,0.0
+categorical__Weather 1_SUNLIGHT,0.0
+categorical__Weather 1_INDOORS,0.0
+categorical__Weather 1_BROWN OUT,0.0
+categorical__Weather 1_CLEAR NIGHT,0.0
+categorical__Weather 1_BRIGHT SUNLIGHT,0.0
+categorical__Weather 1_BLOWING SAND,0.0
+categorical__Road Condition 1_OTHER* - GAS STATION,0.0
+categorical__Road Condition 1_OTHER* - FOOD GREASE,0.0
+categorical__Road Condition 1_OTHER* - FLOOD CHANNEL,0.0
+categorical__Road Condition 1_OTHER* - FLASHING LIGHTS,0.0
+categorical__Road Condition 1_OTHER* - FD TRAINING,0.0
+categorical__Road Condition 1_OTHER* - FADED LINE MARKINGS,0.0
+categorical__Road Condition 1_OTHER* - EXCESS WATER ON ROAD,0.0
+categorical__Road Condition 1_OTHER* - EMERGENCY VEHICLE,0.0
+categorical__Road Condition 1_OTHER* - ELEVATED BRIDGE,0.0
+categorical__Road Condition 1_OTHER* - ELECTRIC SIGNAGE,0.0
+categorical__Road Condition 1_OTHER* - DRIVEWAY,0.0
+categorical__Road Condition 1_OTHER* - DOWNED TREE IN ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - DITCH,0.0
+categorical__Road Condition 1_OTHER* - DIRT SHOULDER,0.0
+categorical__Road Condition 1_OTHER* - GRASS FIELD,0.0
+categorical__Road Condition 1_OTHER* - GRASS/DIRT,0.0
+categorical__Road Condition 1_OTHER* - LOOSE GRAVEL,0.0
+categorical__Road Condition 1_OTHER* - LOOSE SEWER GRATE,0.0
+categorical__Road Condition 1_OTHER* - GRAVEL ALLEY,0.0
+categorical__Road Condition 1_OTHER* - HEAVY CROSS TRAFFIC,0.0
+categorical__Road Condition 1_OTHER* - HEAVY TRAFFIC,0.0
+categorical__Road Condition 1_OTHER* - HILL,0.0
+categorical__Road Condition 1_OTHER* - ICE,0.0
+categorical__Road Condition 1_OTHER* - ICY,0.0
+categorical__Road Condition 1_OTHER* - ICY/SNOW,0.0
+categorical__Road Condition 1_OTHER* - IN CAR WASH,0.0
+categorical__Road Condition 1_OTHER* - INSIDE CAR WASH,0.0
+categorical__Road Condition 1_OTHER* - LANE CLOSED,0.0
+categorical__Road Condition 1_OTHER* - LANE CLOSURE,0.0
+categorical__Road Condition 1_OTHER* - LARGE BUMPS,0.0
+categorical__Road Condition 1_OTHER* - LARGE PUDDLES,0.0
+categorical__Road Condition 1_OTHER* - LEAFS & MUD,0.0
+categorical__Road Condition 1_OTHER* - OVERHANGING BRANCH,0.0
+categorical__Road Condition 1_OTHER* - PARK-LOT,0.0
+categorical__Road Condition 1_OTHER* - PARKED,0.0
+categorical__Road Condition 1_OTHER* - PARKING LOT,0.0
+categorical__Road Condition 1_OTHER* - PARKING LOT DITCHES,0.0
+categorical__Road Condition 1_OTHER* - PARKING STRUCTURE,0.0
+categorical__Road Condition 1_OTHER* - PARKING VIOLATIONS,0.0
+categorical__Road Condition 1_OTHER* - PILE OF DIRT ON ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - POLICE ACTION,0.0
+categorical__Road Condition 1_OTHER* - POLICE CAR/LIGHTS SIRENS,0.0
+categorical__Road Condition 1_OTHER* - POLICE UNITS IN ROAD,0.0
+categorical__Road Condition 1_OTHER* - POTHOLE,0.0
+categorical__Road Condition 1_OTHER* - POWER OUTAGE,0.0
+categorical__Road Condition 1_OTHER* - PRIVATE PROPERTY,0.0
+categorical__Road Condition 1_OTHER* - PUBLIC PARK,0.0
+categorical__Road Condition 1_OTHER* - RAINY,0.0
+categorical__Road Condition 1_OTHER* - RAISED ASPHALT,0.0
+categorical__Road Condition 1_OTHER* - RAISED CONCRETE,0.0
+categorical__Road Condition 1_OTHER* - LOW HANGING CABLE,0.0
+categorical__Road Condition 1_OTHER* - MUDDY ROAD,0.0
+categorical__Road Condition 1_OTHER* - MUDDY SURFACE,0.0
+categorical__Road Condition 1_OTHER* - N/A,0.0
+categorical__Road Condition 1_OTHER* - NATURAL BROOK.,0.0
+categorical__Road Condition 1_OTHER* - NEW TRAFFIC PATTERN,0.0
+categorical__Road Condition 1_OTHER* - NEWLY PAVED ROAD,0.0
+categorical__Road Condition 1_OTHER* - NO AT-SCENE INVESTIGATION,0.0
+categorical__Road Condition 1_OTHER* - NO LANE MARKINGS,0.0
+categorical__Road Condition 1_OTHER* - OBJECT IN ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - OFF ROAD,0.0
+categorical__Road Condition 1_OTHER* - OIL ON ROAD,0.0
+categorical__Road Condition 1_OTHER* - OIL SLICK,0.0
+categorical__Road Condition 1_OTHER* - OTHER*,0.0
+categorical__Road Condition 1_OTHER* - SEE NARRATIVE,0.0
+categorical__Road Condition 1_OTHER* - SDDITIONAL CRASH,0.0
+categorical__Road Condition 1_OTHER* - SCHOOL ZONE,0.0
+categorical__Road Condition 1_OTHER* - SAND,0.0
+categorical__Road Condition 1_OTHER* - S/B ROAD CLOSURE,0.0
+categorical__Road Condition 1_OTHER* - RUAL DESERT ROAD,0.0
+categorical__Road Condition 1_OTHER* - RR TRACKS,0.0
+categorical__Road Condition 1_OTHER* - ROUNDABOUT,0.0
+categorical__Road Condition 1_OTHER* - ROCK IN ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - ROADWAY DIP,0.0
+categorical__Road Condition 1_OTHER* - ROADWAY CURVATURE,0.0
+categorical__Road Condition 1_OTHER* - ROAD CLOSER,0.0
+categorical__Road Condition 1_OTHER* - ROAD CLOSED,0.0
+categorical__Road Condition 1_OTHER* - RAISED SIDEWALK,0.0
+categorical__Road Condition 1_OTHER* - SHARP TURN,0.0
+categorical__Road Condition 1_OTHER* - SIDEWALK,0.0
+categorical__Road Condition 1_OTHER* - TRAFFIC,0.0
+categorical__Road Condition 1_OTHER* - TRAFFIC LIGHT NOT WORKING,0.0
+categorical__Road Condition 1_OTHER* - SIGNAL LIGHTS OUT,0.0
+categorical__Road Condition 1_OTHER* - SIGNALS NOT FUNCTIONING,0.0
+categorical__Road Condition 1_OTHER* - SIGNIFICANT GRADE,0.0
+categorical__Road Condition 1_OTHER* - SLICK,0.0
+categorical__Road Condition 1_OTHER* - SLIPPERY GUTTER,0.0
+categorical__Road Condition 1_OTHER* - SLOPPED ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - SPEED BUMP,0.0
+categorical__Road Condition 1_OTHER* - STALLED VEHICLE,0.0
+categorical__Road Condition 1_OTHER* - STANDING WATER,0.0
+categorical__Road Condition 1_OTHER* - STEEP DECLINE,0.0
+categorical__Road Condition 1_OTHER* - STEEP INCLINE,0.0
+categorical__Road Condition 1_OTHER* - STREET WAS WET,0.0
+categorical__Road Condition 1_OTHER* - SUN LIGHT,0.0
+categorical__Road Condition 1_OTHER* - SUNSET,0.0
+categorical__Road Condition 1_OTHER* - UNKNOWN,0.0
+categorical__Road Condition 1_OTHER* - UNK LOCATION,0.0
+categorical__Road Condition 1_OTHER* - UNK,0.0
+categorical__Road Condition 1_OTHER* - UNEVEN SURFACE,0.0
+categorical__Road Condition 1_OTHER* - UNEVEN SIDEWALK,0.0
+categorical__Road Condition 1_OTHER* - UNEVEN ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - UNEVEN PAVEMENT,0.0
+categorical__Road Condition 1_OTHER* - UNEVEN CONCRETE,0.0
+categorical__Road Condition 1_OTHER* - UNEVEN ASPHALT,0.0
+categorical__Road Condition 1_OTHER* - TUMBLEWEEDS IN ROADWAY,0.0
+categorical__Road Condition 1_OTHER* - TTC PLAN,0.0
+categorical__Road Condition 1_OTHER* - TREE TRIMING,0.0
+categorical__Road Condition 1_OTHER* - TREE DOWN,0.0
+categorical__Road Condition 1_OTHER* - TREE BRANCH,0.0
+categorical__Road Condition 1_OTHER* - UNRELATED COLLISION,0.0
+categorical__Road Condition 1_OTHER* - UNRELATED TC ON ROADWAY,0.0
+categorical__Road Condition 1_REDUCED ROADWAY WIDTH,0.0
+categorical__Road Condition 1_REDUCED ROADWAY WIDTH - REDUCED ROADWAY WIDTH,0.0
+categorical__Road Condition 1_OTHER* - WET- SLIPPERY,0.0
+categorical__Road Condition 1_OTHER* - WIDER LANE,0.0
+categorical__Road Condition 1_OTHER* - WET ROADS DUE TO RAIN,0.0
+categorical__Road Condition 1_OTHER* - WET ROADS,0.0
+categorical__Road Condition 1_OTHER* - WET AT CROSSWALK,0.0
+categorical__Road Condition 1_OTHER* - WET GRASS,0.0
+categorical__Road Condition 1_OTHER* - WATER,0.0
+categorical__Road Condition 1_OTHER* - UNRELATED VEHICLE FIRE,0.0
+categorical__Road Condition 1_OTHER* - WET,0.0
+categorical__Road Condition 1_OTHER* - WATER ON ROAD,0.0
+categorical__Collision Type Description_Missing,0.0
+categorical__LightingDescription_Missing,0.0
+categorical__LightingDescription_DARK-STREET LIGHTS NOT FUNCTIONING*,0.0
+categorical__Collision Type Description_REAR END,0.0

@@ -1,0 +1,228 @@
+{
+  "run": "20261209_074955_781574",
+  "master": "local[2]",
+  "raw_bytes": 1082274132,
+  "files": [
+    {
+      "name": "crashes_2024.csv",
+      "bytes": 197642592
+    },
+    {
+      "name": "parties_2024.csv",
+      "bytes": 217114239
+    },
+    {
+      "name": "crashes_2025.csv",
+      "bytes": 187518768
+    },
+    {
+      "name": "parties_2025.csv",
+      "bytes": 211231963
+    },
+    {
+      "name": "crashes_2026.csv",
+      "bytes": 127228982
+    },
+    {
+      "name": "parties_2026.csv",
+      "bytes": 141537588
+    }
+  ],
+  "stage": "complete",
+  "crash_rows": 1086337,
+  "party_rows": 2120639,
+  "invalid_crash_keys": 0,
+  "duplicate_crash_key_groups": 0,
+  "joined_rows": 1086337,
+  "parquet_rows": 1086337,
+  "collision_types": [
+    {
+      "year": 2024,
+      "collision_type": "REAR END",
+      "count": 123226,
+      "rank": 1
+    },
+    {
+      "year": 2024,
+      "collision_type": "SIDE SWIPE",
+      "count": 92707,
+      "rank": 2
+    },
+    {
+      "year": 2024,
+      "collision_type": "BROADSIDE",
+      "count": 74921,
+      "rank": 3
+    },
+    {
+      "year": 2024,
+      "collision_type": "HIT OBJECT",
+      "count": 73082,
+      "rank": 4
+    },
+    {
+      "year": 2024,
+      "collision_type": "HEAD-ON",
+      "count": 18651,
+      "rank": 5
+    },
+    {
+      "year": 2025,
+      "collision_type": "REAR END",
+      "count": 118555,
+      "rank": 1
+    },
+    {
+      "year": 2025,
+      "collision_type": "SIDE SWIPE",
+      "count": 90488,
+      "rank": 2
+    },
+    {
+      "year": 2025,
+      "collision_type": "HIT OBJECT",
+      "count": 70504,
+      "rank": 3
+    },
+    {
+      "year": 2025,
+      "collision_type": "BROADSIDE",
+      "count": 70466,
+      "rank": 4
+    },
+    {
+      "year": 2025,
+      "collision_type": "HEAD-ON",
+      "count": 18282,
+      "rank": 5
+    },
+    {
+      "year": 2026,
+      "collision_type": "REAR END",
+      "count": 80172,
+      "rank": 1
+    },
+    {
+      "year": 2026,
+      "collision_type": "SIDE SWIPE",
+      "count": 61132,
+      "rank": 2
+    },
+    {
+      "year": 2026,
+      "collision_type": "HIT OBJECT",
+      "count": 46003,
+      "rank": 3
+    },
+    {
+      "year": 2026,
+      "collision_type": "BROADSIDE",
+      "count": 45901,
+      "rank": 4
+    },
+    {
+      "year": 2026,
+      "collision_type": "HEAD-ON",
+      "count": 11134,
+      "rank": 5
+    }
+  ],
+  "year_totals": [
+    {
+      "year": 2024,
+      "total": 417173,
+      "unknown": 357
+    },
+    {
+      "year": 2025,
+      "total": 402618,
+      "unknown": 19028
+    },
+    {
+      "year": 2026,
+      "total": 266546,
+      "unknown": 51545
+    }
+  ],
+  "label_rule": "Positive if either count > 0; negative only if both counts explicitly zero; otherwise unknown. May differ from earlier scikit-learn labeling.",
+  "streaming": {
+    "expected": 1000,
+    "processed": 1000,
+    "batches": [
+      {
+        "batch_id": 0,
+        "input_rows": 250
+      },
+      {
+        "batch_id": 1,
+        "input_rows": 250
+      },
+      {
+        "batch_id": 2,
+        "input_rows": 250
+      },
+      {
+        "batch_id": 3,
+        "input_rows": 250
+      }
+    ],
+    "counts": [
+      {
+        "collision_type": "HIT OBJECT",
+        "count": 391
+      },
+      {
+        "collision_type": "REAR END",
+        "count": 241
+      },
+      {
+        "collision_type": "SIDE SWIPE",
+        "count": 169
+      },
+      {
+        "collision_type": "BROADSIDE",
+        "count": 95
+      },
+      {
+        "collision_type": "HEAD-ON",
+        "count": 38
+      },
+      {
+        "collision_type": "OVERTURNED",
+        "count": 29
+      },
+      {
+        "collision_type": "OTHER",
+        "count": 22
+      },
+      {
+        "collision_type": "VEHICLE/PEDESTRAIN",
+        "count": 15
+      }
+    ],
+    "method": "Historical 2026 file replay; maxFilesPerTrigger=1; availableNow"
+  },
+  "mllib": {
+    "framework": "Spark MLlib",
+    "model": "Logistic Regression",
+    "train_rows": 172078,
+    "test_rows": 42923,
+    "accuracy": 0.6301516669384712,
+    "precision": 0.6351170568561872,
+    "recall": 0.6800662518465463,
+    "f1": 0.6568235370414405,
+    "roc_auc": 0.6797209407760819,
+    "fit_seconds": 10.94510162000006,
+    "tn": 11856,
+    "fp": 8728,
+    "fn": 7147,
+    "tp": 15192,
+    "features": [
+      "collision_type",
+      "weather",
+      "road_condition",
+      "lighting"
+    ],
+    "scope": "2026 known labels; hash 80/20 split"
+  }
+}

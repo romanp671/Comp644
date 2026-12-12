@@ -1,0 +1,50 @@
+{
+  "source": "crashes_2026.csv",
+  "scope": "first requested historical records; replay, not live traffic feed",
+  "topic": "comp644-crashes-20261209084456250878",
+  "published": 1000,
+  "consumed": 1000,
+  "unique_events": 1000,
+  "validated": true,
+  "collision_types": {
+    "VEHICLE/PEDESTRAIN": 28,
+    "REAR END": 307,
+    "HIT OBJECT": 184,
+    "SIDE SWIPE": 206,
+    "BROADSIDE": 176,
+    "OTHER": 35,
+    "HEAD-ON": 36,
+    "OVERTURNED": 27,
+    "Unknown": 1
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "published": 250,
+      "elapsed_seconds": 3.768,
+      "consumed": 250,
+      "cumulative_consumed": 250
+    },
+    {
+      "batch": 2,
+      "published": 250,
+      "elapsed_seconds": 10.194,
+      "consumed": 250,
+      "cumulative_consumed": 500
+    },
+    {
+      "batch": 3,
+      "published": 250,
+      "elapsed_seconds": 16.74,
+      "consumed": 250,
+      "cumulative_consumed": 750
+    },
+    {
+      "batch": 4,
+      "published": 250,
+      "elapsed_seconds": 23.294,
+      "consumed": 250,
+      "cumulative_consumed": 1000
+    }
+  ]
+}
