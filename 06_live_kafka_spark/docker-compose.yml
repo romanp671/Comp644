@@ -1,0 +1,6 @@
+services:
+  kafka:
+    image: apache/kafka:4.1.2
+    container_name: comp644-kafka-live
+    ports:
+      - "9092:9092"
